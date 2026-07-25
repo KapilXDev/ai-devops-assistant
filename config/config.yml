@@ -1,0 +1,6 @@
+application:
+  name: DevOps Assistant
+  version: 1.0.0
+
+llm:
+  provider: openai
